@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF12141A</color>
+    <color name="dpad">#FF1B1E26</color>
+    <color name="dpad_stroke">#FF2C313D</color>
+    <color name="surface">#FF262A35</color>
+    <color name="ripple">#40FFFFFF</color>
+    <color name="accent">#FF4F7CFF</color>
+    <color name="power">#FFD23B3B</color>
+    <color name="text">#FFF2F4F8</color>
+    <color name="muted">#FF9AA3B5</color>
+    <color name="ok">#FF4CC38A</color>
+    <color name="error">#FFFF7A6E</color>
+</resources>
