@@ -114,7 +114,7 @@ class RemoteActivity : Activity(), RemoteClient.Listener {
 
     override fun onVolume(level: Int, max: Int, muted: Boolean) {
         if (max <= 0) return
-        b.tvVolume.text = if (muted) "Mute" else "Vol $level"
+        b.tvVolume.text = if (muted) "· Mute" else "· Vol $level"
     }
 
     private fun askToPair() {
@@ -187,6 +187,13 @@ class RemoteActivity : Activity(), RemoteClient.Listener {
         b.btnKeyboard.setOnClickListener { haptic(it); showKeyboard(true) }
         b.btnCloseKb.setOnClickListener { showKeyboard(false) }
         b.btnChange.setOnClickListener { openDeviceList(null) }
+        b.btnMore.setOnClickListener {
+            haptic(it)
+            val show = b.extraPanel.visibility != View.VISIBLE
+            b.extraPanel.visibility = if (show) View.VISIBLE else View.GONE
+            it.animate().rotation(if (show) 90f else 0f).setDuration(150)
+            if (show) b.extraPanel.post { (b.extraPanel.parent.parent as? android.widget.ScrollView)?.smoothScrollTo(0, b.extraPanel.bottom) }
+        }
 
         b.input.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}

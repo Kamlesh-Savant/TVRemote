@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg">#FF12141A</color>
-    <color name="dpad">#FF1B1E26</color>
-    <color name="dpad_stroke">#FF2C313D</color>
-    <color name="surface">#FF262A35</color>
-    <color name="ripple">#40FFFFFF</color>
-    <color name="accent">#FF4F7CFF</color>
-    <color name="power">#FFD23B3B</color>
+    <color name="bg">#FF101217</color>
+    <color name="dpad">#FF1C2029</color>
+    <color name="dpad_stroke">#FF353B49</color>
+    <color name="surface">#FF2A2F3B</color>
+    <color name="ripple">#55FFFFFF</color>
+    <color name="accent">#FF3D6BFF</color>
+    <color name="power">#FFE53935</color>
+    <color name="c_back">#FFF57C00</color>
+    <color name="c_home">#FF1E88E5</color>
+    <color name="c_vol">#FF2E9E4F</color>
+    <color name="c_mic">#FF8E44EC</color>
     <color name="text">#FFF2F4F8</color>
     <color name="muted">#FF9AA3B5</color>
     <color name="ok">#FF4CC38A</color>
